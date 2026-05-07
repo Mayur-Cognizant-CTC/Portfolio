@@ -15,58 +15,59 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Co-Founder</h4>
-                <h5>CallHQ.ai</h5>
+                <h4>Web Developer Intern</h4>
+                <h5>InternPro · Nagpur</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>2025</h3>
             </div>
             <p>
-              Building CallHQ.ai, a voice AI platform for
-              automating customer calls, support, and conversions.
+              May 2025 – Sep 2025. Developing a full-stack app with Next.js,
+              including API routes, forms, and authentication. Built responsive UI
+              with Tailwind CSS, MUI, and GSAP animations. Collaborated in an agile
+              team using Git, contributing to discussions and code reviews.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Adobe</h4>
-                <h5>6+ years · Noida</h5>
+                <h4>IEEE CIS ChairPerson</h4>
+                <h5>GH Raisoni College · Nagpur</h5>
               </div>
-              <h3>2017–24</h3>
+              <h3>2024–25</h3>
             </div>
             <p>
-              Senior Lead Software Engineer (Feb 2024 – May 2024). Lead Software
-              Engineer (Feb 2021 – Feb 2024). Software Engineer II (Dec 2017 –
-              Feb 2021): internationalization, globalization, and localization for
-              Adobe Technical Communication Suite; functional and linguistic testing
-              strategy; in-house tooling; collaboration with product and engineering
-              for high-quality localized releases.
+              Oct 2024 – Sep 2025. Led a student committee to organize and execute
+              technical events and initiatives. Conducted weekly meetings to align
+              team goals and track progress. Strengthened collaboration through
+              team-building and increased IEEE CIS visibility on campus.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Consultant</h4>
-                <h5>Genpact Headstrong </h5>
+                <h4>Web Developer Intern</h4>
+                <h5>SsInfotech · Nagpur</h5>
               </div>
-              <h3>2016–17</h3>
+              <h3>2024</h3>
             </div>
             <p>
-              Sep 2016 – Nov 2017. Developed and maintained WCF services consumed
-              by the UI; deployment support across environments; NUnit tests and
-              coverage; bug fixes from QA and users; database work.
+              May 2024 – Nov 2024. Developed web applications using HTML, CSS, and
+              JavaScript. Implemented responsive design to ensure mobile
+              compatibility. Collaborated with developers to improve user experience.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Sf Engineer</h4>
-                <h5>Infogain</h5>
+                <h4>B.Tech CSE-AI/ML</h4>
+                <h5>GH Raisoni College · Nagpur</h5>
               </div>
-              <h3>2013-16</h3>
+              <h3>2022–26</h3>
             </div>
             <p>
-              Software engineering across enterprise projects, contributing to
-              design, development, and delivery of business applications.
+              Pursuing B.Tech in Computer Science with specialization in AI/ML.
+              Active member and ChairPerson of IEEE CIS student chapter, contributing
+              to technical growth and campus innovation.
             </p>
           </div>
         </div>

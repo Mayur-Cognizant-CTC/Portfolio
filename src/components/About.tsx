@@ -6,11 +6,11 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I am currently co-founder of CallHQ.ai, building real-time voice AI for
-          businesses. I am a technologist at heart with strong business judgment—
-          I enjoy going from product strategy to hands-on engineering. My background
-          spans leadership at Adobe, founding Broki and CallHQ, and shipping
-          full-stack products end to end.
+          Computer science student skilled in React and Next.js, building
+          responsive web apps. Actively developing backend skills to pursue
+          full-stack development. Demonstrates strong problem-solving skills,
+          adaptability, and a collaborative mindset. Currently serving as IEEE CIS
+          ChairPerson at GH Raisoni College of Engineering, Nagpur.
         </p>
       </div>
     </div>
